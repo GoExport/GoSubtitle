@@ -2,6 +2,13 @@
 
 GoSubtitle is a PyQt6 desktop application for converting **Wrapper: Offline** Movie XML files (containing TTS entries) into standard SRT subtitle files. It supports both an interactive GUI for editing and a powerful command-line interface for batch processing and automation.
 
+> [!NOTE]
+> This project utilizes artificial intelligence (AI) as an assistive tool throughout its development. AI may be used for code generation, debugging, optimization, documentation, and research.
+>
+> The use of AI does not replace human oversight, decision-making, or responsibility. The maintainer remains responsible for the project's development, direction, and maintenance.
+>
+> This disclosure is provided in the interest of transparency with users, contributors, and the wider open-source community.
+
 ## Key Features
 
 - **Wrapper: Offline XML to SRT**: Converts Movie XML files with `<sound tts="1">` entries to SRT, preserving speaker names and timing.
